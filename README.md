@@ -1,5 +1,4 @@
 # Bank-Customer-Data-Analysis
-# Bank Customer Data Analysis
 
 ## Project Overview
 
