@@ -1,0 +1,40 @@
+
+BANK CUSTOMER ANALYSIS - BUSINESS INSIGHTS REPORT
+
+1. Customer Overview
+Total customers: 10000
+
+2. Customer Churn
+Customers who left: 2037
+Customers who stayed: 7963
+Churn rate: 20.37%
+Retention rate: 79.63%
+
+3. Customer Demographics
+Average customer age: 38.92
+Male customers: 5457
+Female customers: 4543
+
+4. Country Analysis
+Country with highest customer count: France
+Country with lowest customer count: Spain
+
+5. Account Balance Analysis
+Average account balance: 76485.89
+Highest account balance: 250898.09
+Customer ID with highest balance: 15757408
+
+6. Active and Inactive Customer Churn
+Active customer churn rate: 14.27%
+Inactive customer churn rate: 26.85%
+
+7. Business Recommendations
+- Contact inactive customers with suitable engagement campaigns.
+- Study customer retention strategies.
+- Investigate why some customers maintain zero balances.
+- Study country-wise customer distribution.
+- Use multiple customer characteristics to identify possible churn risk.
+
+Note:
+These findings describe patterns in the available dataset.
+They do not establish the causes of customer churn.

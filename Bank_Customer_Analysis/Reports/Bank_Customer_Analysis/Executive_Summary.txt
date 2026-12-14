@@ -1,0 +1,27 @@
+
+EXECUTIVE SUMMARY
+BANK CUSTOMER ANALYSIS
+
+This project analyzes bank customer data using Python,
+Pandas, Matplotlib and Seaborn.
+
+The dataset contains 10000 customer records.
+
+Key Findings:
+
+- Total customers: 10000
+- Customers who left the bank: 2037
+- Customers who stayed: 7963
+- Customer churn rate: 20.37%
+- Customer retention rate: 79.63%
+- Average customer age: 38.92
+- Average account balance: 76485.89
+
+Inactive customers have a churn rate of 26.85%,
+while active customers have a churn rate of 14.27%.
+
+The analysis provides insights into customer demographics,
+account balances, customer segments and churn patterns.
+
+The bank can use these insights to improve customer engagement
+and develop strategies to support customer retention.
